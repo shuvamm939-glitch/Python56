@@ -50,3 +50,9 @@ greeting = 'Hello'
 name = input("What is your name? ")
 message = greeting + name
 print(message)
+
+
+#", Using f-strings to format strings"
+name = input("Enter ur name:")
+message = greeting + ', ' +name
+print(message)
