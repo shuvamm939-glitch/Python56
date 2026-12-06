@@ -324,12 +324,9 @@ Watching a tutorial isn't enough. I'll try to write the code myself, change thin
 
 ## The Goal
 
-By the end of this journey, I want to be comfortable writing code without depending on tutorials for every little thing.
-
-I want to understand the fundamentals, build applications, work with data and eventually explore AI and Machine Learning.
+By the end of this journey, You will be comfortable writing code without depending on tutorials for every little thing.
 
 This repository will grow as I learn. Some code might be simple, some might be messy, and some might not work on the first try. That's fine.
 
 **December 2026 — September 2027**
 
-*One lecture, one concept and one step at a time.*
