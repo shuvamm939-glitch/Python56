@@ -1,6 +1,7 @@
 #print welcome maessage(all types of print statements)
 print("Hello World!")
 print('Hello World!')
+print("""Hello World!""")
 message = 'Hello World'
 print(message)
 message1 = "Shuvam's House"   #Option 1: Using double quotes to include double quote in string
